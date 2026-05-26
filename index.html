@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRO-CLIMATE Living Lab Self-Assessment Questionnaire</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="page-wrapper">
+    <section class="hero">
+      <div class="badge">PRO-CLIMATE</div>
+      <h1>Living Lab Self-Assessment Questionnaire</h1>
+      <p>
+        This questionnaire captures the final status, governance, participation,
+        outputs, impact, sustainability and replication potential of each PRO-CLIMATE Living Lab.
+      </p>
+      <p class="note">
+        Estimated completion time: 20–30 minutes.
+      </p>
+    </section>
+
+    <section class="form-card">
+      <div class="progress-wrapper">
+        <div class="progress-info">
+          <span id="stepLabel">Section 1 of 10</span>
+          <span id="progressPercent">10%</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+      </div>
+
+      <form id="assessmentForm">
+
+        <!-- CONSENT -->
+        <section class="form-step active">
+          <h2>Consent and Data Protection</h2>
+
+          <div class="info-box">
+            <p>
+              The information collected through this questionnaire will be used for PRO-CLIMATE
+              Living Lab assessment, reporting, learning and sustainability planning.
+            </p>
+          </div>
+
+          <label class="checkbox-line">
+            <input type="checkbox" name="consent_confirmed" value="Yes" required />
+            I confirm that I understand the purpose of this questionnaire and agree to submit this information.
+          </label>
+
+          <label>
+            Respondent email
+            <input type="email" name="respondent_email" placeholder="name@example.com" required />
+          </label>
+        </section>
+
+        <!-- A -->
+        <section class="form-step">
+          <h2>A. Living Lab Profile</h2>
+
+          <label>A1. Name of Living Lab
+            <input type="text" name="living_lab_name" required />
+          </label>
+
+          <label>A2. Country / region / city
+            <input type="text" name="country_region_city" required />
+          </label>
+
+          <label>A3. Lead organisation
+            <input type="text" name="lead_organisation" required />
+          </label>
+
+          <label>A4. Main contact person
+            <textarea name="main_contact_person" placeholder="Name, role, email" required></textarea>
+          </label>
+
+          <fieldset>
+            <legend>A5. Which type of area does the Living Lab mainly represent?</legend>
+            <label><input type="checkbox" name="area_type" value="Urban" /> Urban</label>
+            <label><input type="checkbox" name="area_type" value="Rural" /> Rural</label>
+            <label><input type="checkbox" name="area_type" value="Coastal" /> Coastal</label>
+            <label><input type="checkbox" name="area_type" value="Island" /> Island</label>
+            <label><input type="checkbox" name="area_type" value="Mountainous" /> Mountainous</label>
+            <label><input type="checkbox" name="area_type" value="Peri-urban" /> Peri-urban</label>
+            <label><input type="checkbox" name="area_type" value="Mixed / regional" /> Mixed / regional</label>
+            <input type="text" name="area_type_other" placeholder="Other" />
+          </fieldset>
+
+          <fieldset>
+            <legend>A6. Which climate adaptation themes were addressed?</legend>
+            <label><input type="checkbox" name="climate_themes" value="Heat stress / urban heat" /> Heat stress / urban heat</label>
+            <label><input type="checkbox" name="climate_themes" value="Flooding" /> Flooding</label>
+            <label><input type="checkbox" name="climate_themes" value="Drought / water scarcity" /> Drought / water scarcity</label>
+            <label><input type="checkbox" name="climate_themes" value="Coastal risks" /> Coastal risks</label>
+            <label><input type="checkbox" name="climate_themes" value="Wildfire risk" /> Wildfire risk</label>
+            <label><input type="checkbox" name="climate_themes" value="Biodiversity / ecosystem resilience" /> Biodiversity / ecosystem resilience</label>
+            <label><input type="checkbox" name="climate_themes" value="Food systems / agriculture" /> Food systems / agriculture</label>
+            <label><input type="checkbox" name="climate_themes" value="Energy behaviour" /> Energy behaviour</label>
+            <label><input type="checkbox" name="climate_themes" value="Mobility behaviour" /> Mobility behaviour</label>
+            <label><input type="checkbox" name="climate_themes" value="Public health and wellbeing" /> Public health and wellbeing</label>
+            <label><input type="checkbox" name="climate_themes" value="Community preparedness" /> Community preparedness</label>
+            <label><input type="checkbox" name="climate_themes" value="Governance and institutional coordination" /> Governance and institutional coordination</label>
+            <input type="text" name="climate_themes_other" placeholder="Other" />
+          </fieldset>
+
+          <label>A7. Briefly describe the main challenge your Living Lab addressed
+            <textarea name="main_challenge" maxlength="1200"></textarea>
+          </label>
+        </section>
+
+        <!-- B -->
+        <section class="form-step">
+          <h2>B. Governance and Stakeholder Ecosystem</h2>
+
+          <fieldset>
+            <legend>B1. Which stakeholder groups were actively involved?</legend>
+            <label><input type="checkbox" name="stakeholder_groups" value="Local government" /> Local government</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="Regional government" /> Regional government</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="National government" /> National government</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="Public agencies" /> Public agencies</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="Universities / research organisations" /> Universities / research organisations</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="Schools / education providers" /> Schools / education providers</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="Private companies" /> Private companies</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="SMEs / start-ups" /> SMEs / start-ups</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="NGOs / civil society organisations" /> NGOs / civil society organisations</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="Community groups" /> Community groups</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="Citizens / residents" /> Citizens / residents</label>
+            <label><input type="checkbox" name="stakeholder_groups" value="Vulnerable or underrepresented groups" /> Vulnerable or underrepresented groups</label>
+            <input type="text" name="stakeholder_groups_other" placeholder="Other" />
+          </fieldset>
+
+          <label>B3. How often did the Living Lab core team meet?
+            <select name="core_team_meeting_frequency">
+              <option value="">Select</option>
+              <option>Less than once per year</option>
+              <option>Once per year</option>
+              <option>Twice per year</option>
+              <option>Quarterly</option>
+              <option>Every two months</option>
+              <option>Monthly</option>
+              <option>More than monthly</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <label>B4. Overall quality of collaboration
+            <select name="collaboration_quality">
+              <option value="">Select</option>
+              <option>Very weak</option>
+              <option>Weak</option>
+              <option>Moderate</option>
+              <option>Strong</option>
+              <option>Very strong</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <label>B5. Please briefly explain your answer
+            <textarea name="collaboration_quality_explanation"></textarea>
+          </label>
+        </section>
+
+        <!-- C -->
+        <section class="form-step">
+          <h2>C. Living Lab Activities and Implementation</h2>
+
+          <fieldset>
+            <legend>C1. Which types of activities were carried out?</legend>
+            <label><input type="checkbox" name="activities_carried_out" value="Stakeholder mapping" /> Stakeholder mapping</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Interviews" /> Interviews</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Surveys" /> Surveys</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Focus groups" /> Focus groups</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Co-creation workshops" /> Co-creation workshops</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Participatory mapping" /> Participatory mapping</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Scenario building" /> Scenario building</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Behaviour change activities" /> Behaviour change activities</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Testing or piloting of solutions" /> Testing or piloting of solutions</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Evaluation workshops" /> Evaluation workshops</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Policy dialogues" /> Policy dialogues</label>
+            <label><input type="checkbox" name="activities_carried_out" value="Training / capacity-building activities" /> Training / capacity-building activities</label>
+            <input type="text" name="activities_other" placeholder="Other" />
+          </fieldset>
+
+          <label>C3. How many Living Lab activities were implemented in total?
+            <input type="number" name="total_activities" min="0" />
+          </label>
+
+          <label>C4. Approximately how many participants were directly involved?
+            <input type="text" name="participant_estimate" />
+          </label>
+
+          <label>C5. Were activities implemented in real-life community settings?
+            <select name="real_life_settings">
+              <option value="">Select</option>
+              <option>Not at all</option>
+              <option>Occasionally</option>
+              <option>About half of the activities</option>
+              <option>Most activities</option>
+              <option>Almost all activities</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <label>C6. Please describe the main real-life settings used
+            <textarea name="real_life_settings_description"></textarea>
+          </label>
+        </section>
+
+        <!-- D -->
+        <section class="form-step">
+          <h2>D. Participation, Inclusion and Behaviour Change</h2>
+
+          <fieldset>
+            <legend>D2. Which groups were specifically considered?</legend>
+            <label><input type="checkbox" name="groups_considered" value="Older people" /> Older people</label>
+            <label><input type="checkbox" name="groups_considered" value="Young people" /> Young people</label>
+            <label><input type="checkbox" name="groups_considered" value="Children / schools" /> Children / schools</label>
+            <label><input type="checkbox" name="groups_considered" value="Low-income groups" /> Low-income groups</label>
+            <label><input type="checkbox" name="groups_considered" value="Migrants / minority communities" /> Migrants / minority communities</label>
+            <label><input type="checkbox" name="groups_considered" value="People with disabilities" /> People with disabilities</label>
+            <label><input type="checkbox" name="groups_considered" value="Rural communities" /> Rural communities</label>
+            <label><input type="checkbox" name="groups_considered" value="Women / gender-specific groups" /> Women / gender-specific groups</label>
+            <label><input type="checkbox" name="groups_considered" value="Climate-vulnerable households" /> Climate-vulnerable households</label>
+            <label><input type="checkbox" name="groups_considered" value="Local businesses" /> Local businesses</label>
+            <label><input type="checkbox" name="groups_considered" value="Public-sector staff" /> Public-sector staff</label>
+            <label><input type="checkbox" name="groups_considered" value="No specific groups" /> No specific groups</label>
+            <input type="text" name="groups_considered_other" placeholder="Other" />
+          </fieldset>
+
+          <label>D3. Did the Living Lab include behavioural change activities?
+            <select name="behaviour_change_activities">
+              <option value="">Select</option>
+              <option>Yes, fully implemented</option>
+              <option>Yes, partly implemented</option>
+              <option>Planned but not implemented</option>
+              <option>No</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <fieldset>
+            <legend>D4. Which behavioural change areas were addressed?</legend>
+            <label><input type="checkbox" name="behaviour_change_areas" value="Climate risk awareness" /> Climate risk awareness</label>
+            <label><input type="checkbox" name="behaviour_change_areas" value="Preparedness for extreme weather" /> Preparedness for extreme weather</label>
+            <label><input type="checkbox" name="behaviour_change_areas" value="Energy use" /> Energy use</label>
+            <label><input type="checkbox" name="behaviour_change_areas" value="Water use" /> Water use</label>
+            <label><input type="checkbox" name="behaviour_change_areas" value="Mobility choices" /> Mobility choices</label>
+            <label><input type="checkbox" name="behaviour_change_areas" value="Food choices" /> Food choices</label>
+            <label><input type="checkbox" name="behaviour_change_areas" value="Nature-based practices" /> Nature-based practices</label>
+            <label><input type="checkbox" name="behaviour_change_areas" value="Community cooperation" /> Community cooperation</label>
+            <label><input type="checkbox" name="behaviour_change_areas" value="Participation in local decision-making" /> Participation in local decision-making</label>
+            <input type="text" name="behaviour_change_areas_other" placeholder="Other" />
+          </fieldset>
+
+          <label>D5. Main behavioural change activity or intervention tested
+            <textarea name="main_behaviour_change_activity"></textarea>
+          </label>
+        </section>
+
+        <!-- E -->
+        <section class="form-step">
+          <h2>E. Tools, Methods and Resources</h2>
+
+          <fieldset>
+            <legend>E1. Which participatory methods were used?</legend>
+            <label><input type="checkbox" name="participatory_methods" value="Interviews" /> Interviews</label>
+            <label><input type="checkbox" name="participatory_methods" value="Surveys" /> Surveys</label>
+            <label><input type="checkbox" name="participatory_methods" value="Focus groups" /> Focus groups</label>
+            <label><input type="checkbox" name="participatory_methods" value="Co-creation workshops" /> Co-creation workshops</label>
+            <label><input type="checkbox" name="participatory_methods" value="Community meetings" /> Community meetings</label>
+            <label><input type="checkbox" name="participatory_methods" value="Participatory mapping" /> Participatory mapping</label>
+            <label><input type="checkbox" name="participatory_methods" value="Visioning exercises" /> Visioning exercises</label>
+            <label><input type="checkbox" name="participatory_methods" value="Scenario workshops" /> Scenario workshops</label>
+            <label><input type="checkbox" name="participatory_methods" value="Serious games" /> Serious games</label>
+            <label><input type="checkbox" name="participatory_methods" value="Citizen science" /> Citizen science</label>
+            <label><input type="checkbox" name="participatory_methods" value="Digital engagement platform" /> Digital engagement platform</label>
+            <input type="text" name="participatory_methods_other" placeholder="Other" />
+          </fieldset>
+
+          <label>E3. Did the Living Lab use PRO-CLIMATE tools, templates or methods?
+            <select name="used_proclimate_tools">
+              <option value="">Select</option>
+              <option>Yes, consistently</option>
+              <option>Yes, partly</option>
+              <option>No</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <label>E4. Which common tools, templates or methods were used?
+            <textarea name="common_tools_used"></textarea>
+          </label>
+        </section>
+
+        <!-- F -->
+        <section class="form-step">
+          <h2>F. Ethics, Data and Openness</h2>
+
+          <label>F2. Were participants informed about how their input would be used?
+            <select name="participants_informed">
+              <option value="">Select</option>
+              <option>Yes, always</option>
+              <option>Yes, in most cases</option>
+              <option>Sometimes</option>
+              <option>No</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <label>F3. Were Living Lab findings shared back with participants?
+            <select name="findings_shared_back">
+              <option value="">Select</option>
+              <option>Yes, more than once</option>
+              <option>Yes, once</option>
+              <option>Planned but not yet done</option>
+              <option>No</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <fieldset>
+            <legend>F4. How were findings shared?</legend>
+            <label><input type="checkbox" name="findings_shared_methods" value="Local meeting / event" /> Local meeting / event</label>
+            <label><input type="checkbox" name="findings_shared_methods" value="Workshop" /> Workshop</label>
+            <label><input type="checkbox" name="findings_shared_methods" value="Report" /> Report</label>
+            <label><input type="checkbox" name="findings_shared_methods" value="Policy brief" /> Policy brief</label>
+            <label><input type="checkbox" name="findings_shared_methods" value="Website" /> Website</label>
+            <label><input type="checkbox" name="findings_shared_methods" value="Newsletter" /> Newsletter</label>
+            <label><input type="checkbox" name="findings_shared_methods" value="Social media" /> Social media</label>
+            <label><input type="checkbox" name="findings_shared_methods" value="Email update" /> Email update</label>
+            <label><input type="checkbox" name="findings_shared_methods" value="Academic publication" /> Academic publication</label>
+            <input type="text" name="findings_shared_methods_other" placeholder="Other" />
+          </fieldset>
+        </section>
+
+        <!-- G -->
+        <section class="form-step">
+          <h2>G. Outputs, Outcomes and Impact</h2>
+
+          <fieldset>
+            <legend>G1. Which outputs were produced?</legend>
+            <label><input type="checkbox" name="outputs_produced" value="Stakeholder map" /> Stakeholder map</label>
+            <label><input type="checkbox" name="outputs_produced" value="Baseline assessment" /> Baseline assessment</label>
+            <label><input type="checkbox" name="outputs_produced" value="Workshop reports" /> Workshop reports</label>
+            <label><input type="checkbox" name="outputs_produced" value="Climate adaptation solution / pilot" /> Climate adaptation solution / pilot</label>
+            <label><input type="checkbox" name="outputs_produced" value="Evaluation report" /> Evaluation report</label>
+            <label><input type="checkbox" name="outputs_produced" value="Policy recommendations" /> Policy recommendations</label>
+            <label><input type="checkbox" name="outputs_produced" value="Learning materials" /> Learning materials</label>
+            <label><input type="checkbox" name="outputs_produced" value="Training materials" /> Training materials</label>
+            <label><input type="checkbox" name="outputs_produced" value="Communication materials" /> Communication materials</label>
+            <label><input type="checkbox" name="outputs_produced" value="Dataset" /> Dataset</label>
+            <label><input type="checkbox" name="outputs_produced" value="Case study description" /> Case study description</label>
+            <label><input type="checkbox" name="outputs_produced" value="Replication guidance" /> Replication guidance</label>
+            <input type="text" name="outputs_produced_other" placeholder="Other" />
+          </fieldset>
+
+          <label>G3. Did the Living Lab monitor impact or results using indicators?
+            <select name="impact_monitored">
+              <option value="">Select</option>
+              <option>Yes, with a clear set of indicators</option>
+              <option>Yes, but informally</option>
+              <option>Partly</option>
+              <option>No</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <fieldset>
+            <legend>G4. Which types of impact were monitored?</legend>
+            <label><input type="checkbox" name="impact_types" value="Social impact" /> Social impact</label>
+            <label><input type="checkbox" name="impact_types" value="Behavioural change" /> Behavioural change</label>
+            <label><input type="checkbox" name="impact_types" value="Governance impact" /> Governance impact</label>
+            <label><input type="checkbox" name="impact_types" value="Environmental / climate adaptation impact" /> Environmental / climate adaptation impact</label>
+            <label><input type="checkbox" name="impact_types" value="Economic impact" /> Economic impact</label>
+            <label><input type="checkbox" name="impact_types" value="Policy impact" /> Policy impact</label>
+            <label><input type="checkbox" name="impact_types" value="Scientific / academic impact" /> Scientific / academic impact</label>
+            <label><input type="checkbox" name="impact_types" value="Capacity-building impact" /> Capacity-building impact</label>
+            <input type="text" name="impact_types_other" placeholder="Other" />
+          </fieldset>
+
+          <label>G5. Up to three key achievements
+            <textarea name="key_achievements"></textarea>
+          </label>
+
+          <label>G6. Up to three main challenges or barriers
+            <textarea name="main_challenges_barriers"></textarea>
+          </label>
+        </section>
+
+        <!-- H -->
+        <section class="form-step">
+          <h2>H. Sustainability, Replication and Legacy</h2>
+
+          <label>H1. Will the Living Lab or its activities continue after PRO-CLIMATE?
+            <select name="continuation_likelihood">
+              <option value="">Select</option>
+              <option>Yes, definitely</option>
+              <option>Yes, likely</option>
+              <option>Possibly</option>
+              <option>Unlikely</option>
+              <option>No</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <fieldset>
+            <legend>H2. Which elements are expected to continue?</legend>
+            <label><input type="checkbox" name="continuing_elements" value="Stakeholder network" /> Stakeholder network</label>
+            <label><input type="checkbox" name="continuing_elements" value="Community engagement activities" /> Community engagement activities</label>
+            <label><input type="checkbox" name="continuing_elements" value="Behaviour change activities" /> Behaviour change activities</label>
+            <label><input type="checkbox" name="continuing_elements" value="Climate adaptation pilots" /> Climate adaptation pilots</label>
+            <label><input type="checkbox" name="continuing_elements" value="Data collection / monitoring" /> Data collection / monitoring</label>
+            <label><input type="checkbox" name="continuing_elements" value="Policy dialogue" /> Policy dialogue</label>
+            <label><input type="checkbox" name="continuing_elements" value="Training / capacity building" /> Training / capacity building</label>
+            <label><input type="checkbox" name="continuing_elements" value="Use of PRO-CLIMATE tools or methods" /> Use of PRO-CLIMATE tools or methods</label>
+            <label><input type="checkbox" name="continuing_elements" value="Cooperation with other Living Labs" /> Cooperation with other Living Labs</label>
+            <input type="text" name="continuing_elements_other" placeholder="Other" />
+          </fieldset>
+
+          <label>H3. Are there resources or funding in place?
+            <select name="resources_funding">
+              <option value="">Select</option>
+              <option>Yes, secured</option>
+              <option>Partly secured</option>
+              <option>Being explored</option>
+              <option>No</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <fieldset>
+            <legend>H6. What would be needed to sustain or scale the Living Lab approach?</legend>
+            <label><input type="checkbox" name="sustain_scale_needs" value="Funding" /> Funding</label>
+            <label><input type="checkbox" name="sustain_scale_needs" value="Staff time" /> Staff time</label>
+            <label><input type="checkbox" name="sustain_scale_needs" value="Political support" /> Political support</label>
+            <label><input type="checkbox" name="sustain_scale_needs" value="Community ownership" /> Community ownership</label>
+            <label><input type="checkbox" name="sustain_scale_needs" value="Institutional integration" /> Institutional integration</label>
+            <label><input type="checkbox" name="sustain_scale_needs" value="Technical tools" /> Technical tools</label>
+            <label><input type="checkbox" name="sustain_scale_needs" value="Data access" /> Data access</label>
+            <label><input type="checkbox" name="sustain_scale_needs" value="Training / capacity building" /> Training / capacity building</label>
+            <label><input type="checkbox" name="sustain_scale_needs" value="Stronger partnerships" /> Stronger partnerships</label>
+            <input type="text" name="sustain_scale_needs_other" placeholder="Other" />
+          </fieldset>
+        </section>
+
+        <!-- I -->
+        <section class="form-step">
+          <h2>I. Final Reflection</h2>
+
+          <label>I1. Overall, how mature is your Living Lab?
+            <select name="overall_maturity">
+              <option value="">Select</option>
+              <option>Early-stage</option>
+              <option>Developing</option>
+              <option>Established</option>
+              <option>Well-established</option>
+              <option>Ready for replication / scale-up</option>
+              <option>I don’t know</option>
+            </select>
+          </label>
+
+          <label>I2. Most important lesson learned
+            <textarea name="lesson_learned"></textarea>
+          </label>
+
+          <label>I3. Recommendation for another region
+            <textarea name="recommendation_for_other_region"></textarea>
+          </label>
+
+          <label>I4. Supporting evidence links
+            <textarea name="supporting_evidence" placeholder="Please list links to reports, agendas, attendance lists, photos, policy briefs, evaluation results or communication materials."></textarea>
+          </label>
+
+          <label>I5. Additional comments
+            <textarea name="additional_comments"></textarea>
+          </label>
+        </section>
+
+        <div class="navigation">
+          <button type="button" id="prevBtn" class="secondary">Previous</button>
+          <button type="button" id="nextBtn">Next</button>
+          <button type="submit" id="submitBtn" class="submit">Submit Assessment</button>
+        </div>
+
+        <p id="statusMessage"></p>
+      </form>
+    </section>
+  </main>
+
+  <script>
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzCP1nvuoUryN_4FgzXv_XV66mswrG5mZwnKHZZzz9IcGSAd60_7iGVWdVnr-pVrtOx/exec";
+
+    const steps = document.querySelectorAll(".form-step");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const submitBtn = document.getElementById("submitBtn");
+    const stepLabel = document.getElementById("stepLabel");
+    const progressPercent = document.getElementById("progressPercent");
+    const progressFill = document.getElementById("progressFill");
+    const form = document.getElementById("assessmentForm");
+    const statusMessage = document.getElementById("statusMessage");
+
+    let currentStep = 0;
+
+    function showStep(index) {
+      steps.forEach((step, i) => {
+        step.classList.toggle("active", i === index);
+      });
+
+      const progress = Math.round(((index + 1) / steps.length) * 100);
+
+      stepLabel.textContent = `Section ${index + 1} of ${steps.length}`;
+      progressPercent.textContent = `${progress}%`;
+      progressFill.style.width = `${progress}%`;
+
+      prevBtn.style.display = index === 0 ? "none" : "inline-block";
+      nextBtn.style.display = index === steps.length - 1 ? "none" : "inline-block";
+      submitBtn.style.display = index === steps.length - 1 ? "inline-block" : "none";
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function validateCurrentStep() {
+      const currentFields = steps[currentStep].querySelectorAll("input, textarea, select");
+
+      for (const field of currentFields) {
+        if (!field.checkValidity()) {
+          field.reportValidity();
+          return false;
+        }
+      }
+
+      return true;
+    }
+
+    nextBtn.addEventListener("click", () => {
+      if (!validateCurrentStep()) return;
+
+      if (currentStep < steps.length - 1) {
+        currentStep++;
+        showStep(currentStep);
+      }
+    });
+
+    prevBtn.addEventListener("click", () => {
+      if (currentStep > 0) {
+        currentStep--;
+        showStep(currentStep);
+      }
+    });
+
+    form.addEventListener("submit", async function (e) {
+      e.preventDefault();
+
+      if (!validateCurrentStep()) return;
+
+      statusMessage.textContent = "Submitting your response...";
+      statusMessage.className = "loading";
+
+      const formData = new FormData(form);
+      const data = {};
+
+      for (const [key, value] of formData.entries()) {
+        if (data[key]) {
+          if (!Array.isArray(data[key])) {
+            data[key] = [data[key]];
+          }
+          data[key].push(value);
+        } else {
+          data[key] = value;
+        }
+      }
+
+      data.submitted_at = new Date().toISOString();
+
+      try {
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: "POST",
+          body: JSON.stringify(data),
+          headers: {
+            "Content-Type": "text/plain;charset=utf-8"
+          }
+        });
+
+        statusMessage.textContent = "Thank you. Your response has been submitted successfully.";
+        statusMessage.className = "success";
+        form.reset();
+        currentStep = 0;
+        showStep(currentStep);
+
+      } catch (error) {
+        statusMessage.textContent = "There was an error submitting the form. Please try again.";
+        statusMessage.className = "error";
+        console.error(error);
+      }
+    });
+
+    showStep(currentStep);
+  </script>
+</body>
+</html>
